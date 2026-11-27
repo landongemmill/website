@@ -1,4 +1,4 @@
-// gives the website access to the public Cloudflare photos bucket (found @ photos.gemmill.net)
+// gives the website access to the public Cloudflare photos bucket (found @ assets.gemmill.net)
 // photos are currently sorted by "Film [num]/filename.JPEG" (subject to change later)
 // claude didnt write this by the way... we in the trenches writing our evil code by HAND
 
